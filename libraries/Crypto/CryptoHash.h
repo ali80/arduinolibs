@@ -20,8 +20,8 @@
  * DEALINGS IN THE SOFTWARE.
  */
 
-#ifndef CRYPTO_HASH_h
-#define CRYPTO_HASH_h
+#ifndef CRYPTO_HASH___h
+#define CRYPTO_HASH___h
 
 #include <inttypes.h>
 #include <stddef.h>
